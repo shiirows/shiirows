@@ -12,15 +12,15 @@ Je suis certifié MuleSoft Developer (MCD), et en ce moment je suis ouvert à un
 stateDiagram-v2
     state "Dinosaure" as Dino
     state "Menuisier ébéniste" as Menuisier
-    state "Stage dev mobile chez Quarz" as Quarz
+    state "Reconversion à la Wild Code School" as WCS
     state "Alternant chez CGI" as Alternant
     state "Développeur MuleSoft chez CGI" as Dev
     state "Prochaine mission" as Next
 
     [*] --> Dino : il y a 65 millions d'années
     Dino --> Menuisier : 2011
-    Menuisier --> Quarz : reconversion, 2021
-    Quarz --> Alternant : 09/2022
+    Menuisier --> WCS : 2021
+    WCS --> Alternant : 09/2022
     Alternant --> Dev : 2023
     Dev --> Next : fin de la mission Cegid, 11/2026
     Next --> [*] : on en parle ?
@@ -28,8 +28,12 @@ stateDiagram-v2
     note right of Menuisier
         Neuf ans de mobilier sur mesure
     end note
+    note right of WCS
+        Formation Java / Angular
+        Stage dev mobile chez Quarz
+    end note
     note right of Alternant
-        Wild Code School, en mission chez Cegid
+        En mission chez Cegid
     end note
     note right of Dev
         Master Java / Angular
