@@ -18,7 +18,7 @@
 - 🔗 **Développeur MuleSoft chez CGI depuis 2022**, dont quatre ans en mission chez Cegid : API sur architectures API-led (Experience, Process, System), DataWeave, CI/CD Azure DevOps.
 - 🔎 **Ouvert à une nouvelle mission ou opportunité** MuleSoft / Java.
 - ☕ **Full-stack Java / Angular** : Master Développeur Full-Stack Java/Angular (OpenClassrooms, Bac+5).
-- 🪵 **Ancien menuisier ébéniste** : neuf ans de mobilier sur mesure avant ma reconversion en 2021. Le même goût du travail bien fini, appliqué au code.
+- 🔨 **Ancien menuisier ébéniste** : neuf ans de mobilier sur mesure avant ma reconversion en 2021. Le même goût du travail bien fini, appliqué au code.
 
 ### 🚀 Projets à la une
 
