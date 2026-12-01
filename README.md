@@ -33,6 +33,8 @@ stateDiagram-v2
         Stage dev mobile chez Quarz
     end note
     note right of Alternant
+        Alternance Wild Code School
+        Concepteur développeur d'application
         En mission chez Cegid
     end note
     note right of Dev
