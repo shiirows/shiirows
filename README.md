@@ -13,7 +13,8 @@ stateDiagram-v2
     state "Dinosaure" as Dino
     state "Menuisier ébéniste" as Menuisier
     state "Reconversion à la Wild Code School" as WCS
-    state "Alternant chez CGI" as Alternant
+    state "Alternance Wild Code School" as Alternant
+    state "Alternance OpenClassrooms" as Master
     state "Développeur MuleSoft chez CGI" as Dev
     state "Prochaine mission" as Next
 
@@ -21,7 +22,8 @@ stateDiagram-v2
     Dino --> Menuisier : 2011
     Menuisier --> WCS : 2021
     WCS --> Alternant : 09/2022
-    Alternant --> Dev : 2023
+    Alternant --> Master : 2023
+    Master --> Dev : 2024
     Dev --> Next : fin de la mission Cegid, 11/2026
     Next --> [*] : on en parle ?
 
@@ -33,12 +35,14 @@ stateDiagram-v2
         Stage dev mobile chez Quarz
     end note
     note right of Alternant
-        Alternance Wild Code School
         Concepteur développeur d'application
-        En mission chez Cegid
+        Chez CGI, en mission chez Cegid
+    end note
+    note right of Master
+        Master Full-Stack Java / Angular
+        Toujours chez CGI, chez Cegid
     end note
     note right of Dev
-        Master Java / Angular
         Certification MuleSoft MCD
         Inventaire des flux
     end note
