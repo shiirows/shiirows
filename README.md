@@ -40,7 +40,7 @@ stateDiagram-v2
 ### Ce sur quoi je travaille
 
 **[Inventaire des flux MuleSoft](https://alexandremazoyer.com/projets/cartographie-flux-mulesoft)**
-Une appli qui cartographie toute une architecture d'intégration, pour savoir en un clic ce qui casse si on modifie une API. Je l'ai lancée dans mon coin, mon équipe l'a adoptée, et elle tourne aujourd'hui en v1.0. Java, Spring Boot, Angular, API Anypoint Platform. Il y a une vidéo de démo sur la fiche.
+Une appli qui cartographie toute une architecture d'intégration, pour savoir en un clic ce qui casse si on modifie une API. Je l'ai lancée de ma propre initiative, et je la fais évoluer pour qu'elle s'adapte à n'importe quelle architecture MuleSoft. Java, Spring Boot, Angular, API Anypoint Platform. Il y a une vidéo de démo sur la fiche.
 
 **[Mystery Query](https://alexandremazoyer.com/projets/mystery-query)**
 Un jeu d'enquête pour apprendre le SQL : on écrit de vraies requêtes pour trouver le coupable, et quand une requête est fausse, le jeu explique pourquoi. Il est en ligne sur [mysteryquery.fr](https://mysteryquery.fr/).
