@@ -20,7 +20,6 @@ stateDiagram-v2
         Alternant : Concepteur développeur d'application
         Master : Master Full-Stack Java / Angular
         Dev : Certification MuleSoft MCD
-        Dev : Inventaire des flux
         [*] --> Alternant
         Alternant --> Master : 2023
         Master --> Dev : 2024
